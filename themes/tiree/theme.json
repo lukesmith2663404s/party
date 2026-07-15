@@ -1,0 +1,105 @@
+{
+  "id": "tiree",
+  "name": "Tiree",
+  "subtitle": "Family holiday party board",
+  "accent": "#1f8a70",
+  "accent2": "#f4d06f",
+  "background": "#f6fbf8",
+  "surface": "#ffffff",
+  "text": "#183028",
+  "currencyName": "Coins",
+  "currencySymbol": "\u00a2",
+  "starName": "Star",
+  "starSymbol": "\u2605",
+  "maxPlayers": 8,
+  "startingCoins": 10,
+  "starCost": 20,
+  "board": {
+    "rows": 6,
+    "cols": 8,
+    "layout": "rectangle",
+    "startIndex": 0,
+    "coinGain": 3,
+    "coinLoss": 3,
+    "diceSides": 12,
+    "coinPlusIndices": [
+      3,
+      9,
+      15,
+      21
+    ],
+    "coinMinusIndices": [
+      6,
+      12,
+      18,
+      22
+    ],
+    "eventIndices": [
+      5,
+      11,
+      17
+    ],
+    "spaceLabels": {
+      "start": "Start",
+      "coinPlus": "+3",
+      "coinMinus": "-3",
+      "event": "?",
+      "normal": ""
+    }
+  },
+  "dice": {
+    "spriteSheet": "/assets/dice/dodecahedron.png",
+    "framesAcross": 4,
+    "framesDown": 3,
+    "frameCount": 12,
+    "rollDurationMs": 1200
+  },
+  "characters": [
+    {
+      "id": "puffin",
+      "name": "Puffin",
+      "sprite": "/themes/tiree/sprites/puffin.svg"
+    },
+    {
+      "id": "sheep",
+      "name": "Sheep",
+      "sprite": "/themes/tiree/sprites/sheep.svg"
+    },
+    {
+      "id": "seal",
+      "name": "Seal",
+      "sprite": "/themes/tiree/sprites/seal.svg"
+    },
+    {
+      "id": "lighthouse",
+      "name": "Lighthouse",
+      "sprite": "/themes/tiree/sprites/lighthouse.svg"
+    },
+    {
+      "id": "tractor",
+      "name": "Tractor",
+      "sprite": "/themes/tiree/sprites/tractor.svg"
+    },
+    {
+      "id": "ferry",
+      "name": "Ferry",
+      "sprite": "/themes/tiree/sprites/ferry.svg"
+    },
+    {
+      "id": "bucket",
+      "name": "Bucket",
+      "sprite": "/themes/tiree/sprites/bucket.svg"
+    },
+    {
+      "id": "icecream",
+      "name": "Ice Cream",
+      "sprite": "/themes/tiree/sprites/icecream.svg"
+    }
+  ],
+  "minigames": [
+    {
+      "id": "placeholder",
+      "name": "Minigames coming soon"
+    }
+  ]
+}
