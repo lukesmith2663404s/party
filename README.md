@@ -1,49 +1,26 @@
+# Party Engine
 
-# Tiree Party Game Starter
-
-This is a base game scaffold for a family party-board game:
-
-- Theme selection
-- QR join flow
-- Phone-based character select
-- Rectangle board with spaces
-- Coin gain/loss spaces
-- One star at a time, costing 20 coins
-- Dice roll 1–12
-- Placeholder minigame slot
+A GitHub Pages-compatible, browser-based party game for a shared TV and phone controllers. The host is authoritative; Firebase Realtime Database only synchronises state.
 
 ## Run locally
 
-```bash
-npm install
-npm start
-```
+1. Copy `.env.example` to `.env` (the supplied configuration is already included locally).
+2. Run `npm.cmd install --cache .npm-cache`.
+3. Run `npm.cmd run dev`.
 
-Then open:
+## Firebase
 
-- Host: `http://localhost:3000/`
-- Phone: scan the QR code from the host screen, or open `http://localhost:3000/phone.html?room=ROOMCODE`
+Enable **Anonymous** sign-in and **Realtime Database**. Deploy `firebase.database.rules.json` from the Firebase console before sharing the app. Its rules are intentionally restrictive: players may only alter their own player record; the host owns room state.
 
-## Dice sprite sheet
+## Deploy
 
-Drop your dodecahedron dice sprite sheet at:
+Run `npm.cmd run build` and publish the generated `dist` directory with GitHub Pages. Configure the same `VITE_FIREBASE_*` values as repository secrets or GitHub Pages build environment variables.
 
-`public/assets/dice/dodecahedron.png`
+## Project structure
 
-The theme config assumes a 4x3 grid of 12 frames. Adjust `themes/tiree/theme.json` if your layout is different.
+- `src/engine` – pure room and board logic
+- `src/firebase` – authentication and synchronisation only
+- `src/screens` – host and phone interfaces
+- `public/themes` – editable theme data/assets
 
-## Themes
-
-Theme data lives in `themes/<theme-id>/theme.json`.
-
-To add a new theme later, create a new folder with:
-
-- `theme.json`
-- sprite images
-- optional music and artwork
-
-The client loads available themes from `/api/themes`.
-
-## Notes
-
-This starter uses a local WebSocket server for syncing room state between the host screen and players' phones. That keeps the QR/join flow and state updates working without needing a paid backend.
+The current implementation is Milestone 1: room creation, QR joining, character selection, theme loading, and a data-loaded placeholder board.

@@ -1,0 +1,4 @@
+{
+  "id":"tiree-starter", "diceSides":12, "starCost":20,
+  "spaces":["start","blue","blue","red","blue","event","blue","star","blue","red","blue","event","blue","blue","red","blue"]
+}

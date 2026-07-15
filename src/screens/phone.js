@@ -1,0 +1,5 @@
+export function renderPhone(root, { code, theme, onJoin }) {
+  root.innerHTML = `<section class="screen phone"><p class="eyebrow">Room ${code}</p><h1>Choose your player.</h1><form id="join"><label>Your name<input name="name" required maxlength="20" autocomplete="name" placeholder="Your name" /></label><div class="characters">${theme.characters.map((c) => `<label><input required type="radio" name="character" value="${c.id}"><img src="${import.meta.env.BASE_URL}${c.sprite}" alt="${c.name}"><span>${c.name}</span></label>`).join('')}</div><button class="primary">Join party</button></form></section>`;
+  root.querySelector('#join').onsubmit = (event) => { event.preventDefault(); const data = new FormData(event.currentTarget); onJoin(data.get('name'), data.get('character')); };
+}
+export function renderJoined(root, code) { root.innerHTML = `<section class="screen phone"><p class="eyebrow">Room ${code}</p><h1>You’re in!</h1><p class="muted">Keep this page open and wait for the host.</p></section>`; }

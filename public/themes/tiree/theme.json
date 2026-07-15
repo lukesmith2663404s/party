@@ -1,0 +1,9 @@
+{
+  "id": "tiree", "name": "Tiree", "currencyName": "Coins", "starName": "Star", "maxPlayers": 8,
+  "characters": [
+    {"id":"puffin","name":"Puffin","sprite":"themes/tiree/sprites/puffin.svg"}, {"id":"sheep","name":"Sheep","sprite":"themes/tiree/sprites/sheep.svg"},
+    {"id":"seal","name":"Seal","sprite":"themes/tiree/sprites/seal.svg"}, {"id":"lighthouse","name":"Lighthouse","sprite":"themes/tiree/sprites/lighthouse.svg"},
+    {"id":"tractor","name":"Tractor","sprite":"themes/tiree/sprites/tractor.svg"}, {"id":"ferry","name":"Ferry","sprite":"themes/tiree/sprites/ferry.svg"},
+    {"id":"bucket","name":"Bucket","sprite":"themes/tiree/sprites/bucket.svg"}, {"id":"icecream","name":"Ice Cream","sprite":"themes/tiree/sprites/icecream.svg"}
+  ]
+}

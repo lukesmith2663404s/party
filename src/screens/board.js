@@ -1,0 +1,3 @@
+export function renderPlaceholderBoard(root, { theme, room }) {
+  root.innerHTML = `<section class="screen board-screen"><div class="eyebrow">${theme.name} · board round 1</div><h1>${theme.starName[0].toUpperCase() + theme.starName.slice(1)} Bay</h1><div class="board">${theme.board.spaces.map((space, index) => `<div class="space ${space}" title="${space}">${index === 0 ? '🏁' : space === 'star' ? '⭐' : space === 'event' ? '?' : index}</div>`).join('')}</div><p class="board-note">Board gameplay begins in Milestone 2. This confirms the theme board is data-loaded and the host controls the game flow.</p><button id="return-lobby" class="secondary">Return to lobby</button></section>`;
+}

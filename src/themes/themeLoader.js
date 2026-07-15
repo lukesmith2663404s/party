@@ -1,0 +1,1 @@
+export async function loadTheme(n){const r=await fetch(`/themes/${n}/theme.json`);return r.json();}
